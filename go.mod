@@ -6,8 +6,8 @@ toolchain go1.27.5
 
 require (
 	golang.org/x/sys v0.49.0
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 	modernc.org/sqlite v1.61.1
 )
 
